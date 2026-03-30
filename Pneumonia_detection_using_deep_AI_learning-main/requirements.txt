@@ -1,0 +1,5 @@
+streamlit>=1.30.0
+pillow>=10.0.0
+numpy>=1.26.0
+# Add torch or tensorflow depending on what you used in Kaggle.
+# Example: tensorflow>=2.15.0  OR  torch>=2.1.0 torchvision
